@@ -21,7 +21,7 @@ class Vehicle:
             return f'Sorry, the {self.brand} \'{self.model}\' is not available now.\n'
         else:
             self.rented = True
-            return f'{self.brand} \'{self.model}\' with license plate \'{self.license_plate}\' has been successfully rented to {self.lessee_name} on {self.rental_date}'# at ${self.price:.2f}/day.'
+            return f'{self.brand} \'{self.model}\' with license plate \'{self.license_plate}\' has been successfully rented to {self.lessee_name} on {self.rental_date}'
         
     def return_vehicle(self, return_date):
         temp_lessee_name = self.lessee_name
